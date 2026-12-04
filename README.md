@@ -44,25 +44,46 @@ Hi, I'm Hogeun Lee, — a 4th-year Computer Science student passionate about arc
 ### 💼 Experiences
 
 <details open>
-<summary><strong>Hama Lab Co., Ltd., Backend Developer</strong> | SEP 2026 - Present</summary>
+<summary><strong>Hama Lab Co., Ltd., Backend Developer</strong> | SEP 2026 - DEC 2026</summary>
 
-- Performing an internship as a developer on the backend team
-- **Overview**: Designed and implemented backend APIs for two global services (education / dating), serving **62K+ production users**
+- Completed a 4-month internship on the backend team
+- **Overview**: Built backend APIs for two global services (education / dating) serving **62K+ production users**, then owned the event pipeline of an elder-care AI CCTV service and built a real-time edge AI inference system
+
+**Global services (education / dating)** | SEP - OCT 2026
+
 - **Core API & data consistency**
   - **0 duplicate processing under concurrency**: CAS-based idempotency and transaction separation (`REQUIRES_NEW`) to keep data consistent across concurrent requests
   - **SG read p95 3.9s → tens of ms (55–77ms measured lag)**: Master-Slave DB routing across the Singapore and Seoul regions, guaranteeing read-after-write consistency on measured latency data
 - **Personalized learning-reminder delivery**
   - **Per-user send time instead of a fixed 20:00 broadcast**: Weighted histogram (14-day half-life) over first-party signals (study activity, notification clicks), with safe fallback below confidence thresholds
-  - **150K-record load test at ~881 TPS**: Compute and dispatch split into two idempotent schedulers with ShedLock; load spread across 24h by iterating timezone slots
-  - **Query volume proportional to active users**: JDBC batching, N+1 removal, covering indexes, and dormant-user exclusion
+  - **150K-record load test at ~881 TPS**: Two idempotent schedulers with ShedLock and timezone-slot iteration to spread load over 24h; JDBC batching, N+1 removal, and covering indexes keep query volume proportional to active users
   - **Impact measured in numbers**: Custom metrics + Grafana dashboards and a holdout A/B lift analysis (z-test, auto-generated reports)
-- **Observability**
+- **Observability & incident analysis**
   - **9 SLO metrics, 10-min MTTR target**: Prometheus·Loki-based observability stack visualizing API and DB metrics, driving data-backed performance decisions
-- **Content data pipeline**
+  - **Cross-region mail failure root-caused**: Traced intermittent password-reset failures in Loki to 8 errors in a single 50-second window on the SG→Seoul SMTP path, then moved SG to region-local SMTP
+- **Content pipeline & QA**
   - **48 units × 6 locales, 49 videos**: Data review and generation pipelines that reduce review and generation time
-- **QA & certification**
-  - **QA**: Partially automated app testing on emulators and verified test cases across the release cycle
-  - **KC (RF) certification**: Prepared certification documents and supported the test lab process
+  - **QA**: Partially automated app testing on emulators and ran Android/iOS sprint QA across the release cycle
+
+**Elder-care AI CCTV fall-detection service (PoC)** | OCT - NOV 2026
+
+- Owned backend event ingestion, alerting, observability, device management, and video access control (~185 commits)
+- **0 duplicate events across 120 concurrent requests**: Serialized per-channel ingestion with a MySQL named lock (`GET_LOCK`) taken as the first statement of the transaction to avoid REPEATABLE READ snapshot misses; verified with a Testcontainers integration test (6 threads × 20 runs)
+- **Idempotent edge ingestion with commit atomicity**: Edge event UUID deduplication, a transactional outbox for alerts, and Redis Pub/Sub → SSE pushes sent only after commit
+- **Default-deny video access**: Ed25519-signed 60-second viewing tokens verified offline by edge devices plus a per-facility IP allowlist; authored an ADR comparing video delivery paths
+- **Requirement changes absorbed safely**: Reworked the event domain (3-state model, daily case numbering, 2-step re-alerts, 30-min inactivity alerts, test mode) together with Flyway migrations, tests, and spec-ID traceability
+- **Alert latency & resilience**: Micrometer latency timer (p95) for the 5-second alert KPI, Resilience4j retry for FCM, and a Redis cache-aside dashboard with MySQL fallback
+- **KC (RF) certification prep**: Consulted designated test labs for the edge device
+
+**Edge AI real-time billiards analytics** | NOV - DEC 2026
+
+- Designed and built a real-time CV inference pipeline on a consumer mini PC with an NPU (DeepX DX-M1)
+- **8 channels at full FPS, 6–8ms inference latency**: Offloaded decoding to the iGPU (VAAPI, 13% load) and inference to the NPU; ran inference on the low-res sub-stream while keeping sub-pixel detection accuracy
+- **2.01M-frame overnight soak with 0 reconnects and 0 errors**
+- **Dual-stream timeline sync**: Mapped sub-stream detections onto the main broadcast timeline using the cameras' shared RTP base (fixed ~33ms offset, zero drift)
+- **Real-time trajectory filter**: Causal EMA low-pass with an outlier gate; rejected RDP as non-causal and documented the rationale
+- **Tablet ↔ edge protocol (ADR)**: WebSocket for continuous push (30Hz frame data, shot/replay events), REST for one-shot idempotent commands
+- **Disk-full incident → independent guard**: Root-caused a 560GB orphan recording buildup (MediaMTX only cleans configured, active paths) and added an age + capacity guard on a systemd timer
 
 </details>
 
