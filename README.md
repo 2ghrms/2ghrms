@@ -49,6 +49,8 @@ Hi, I'm Hogeun Lee, — a 4th-year Computer Science student passionate about arc
 - Completed a 4-month internship on the backend team
 - **Overview**: Built backend APIs for two global services (education / dating) serving **62K+ production users**, then owned the event pipeline of an elder-care AI CCTV service and built a real-time edge AI inference system
 
+<dl><dd>
+
 <details>
 <summary><strong>Global services (education / dating)</strong> | SEP - OCT 2026</summary>
 
@@ -93,6 +95,8 @@ Hi, I'm Hogeun Lee, — a 4th-year Computer Science student passionate about arc
 - **Disk-full incident → independent guard**: Root-caused a 560GB orphan recording buildup (MediaMTX only cleans configured, active paths) and added an age + capacity guard on a systemd timer
 
 </details>
+
+</dd></dl>
 
 </details>
 
