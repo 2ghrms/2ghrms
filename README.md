@@ -47,7 +47,7 @@ Hi, I'm Hogeun Lee, — a 4th-year Computer Science student passionate about arc
 <summary><strong>Hama Lab Co., Ltd., Backend Developer</strong> | SEP 2026 - DEC 2026</summary>
 
 - Completed a 4-month internship on the backend team
-- **Overview**: Built backend APIs for two global services (education / dating) serving **62K+ production users**, then owned the event pipeline of an elder-care AI CCTV service and built a real-time edge AI inference system
+- **Overview**: Built backend APIs for two global services (education / dating) serving **62K+ production users**, then owned the event pipeline of a B2B AI monitoring PoC and built a real-time edge AI inference system
 
 <dl><dd>
 
@@ -71,15 +71,15 @@ Hi, I'm Hogeun Lee, — a 4th-year Computer Science student passionate about arc
 </details>
 
 <details>
-<summary><strong>Elder-care AI CCTV fall-detection service (PoC)</strong> | OCT - NOV 2026</summary>
+<summary><strong>B2B real-time AI event monitoring platform (PoC)</strong> | OCT - NOV 2026</summary>
 
-- Owned backend event ingestion, alerting, observability, device management, and video access control (~185 commits)
+- Owned backend event ingestion, notifications, observability, and device/access control
 - **0 duplicate events across 120 concurrent requests**: Serialized per-channel ingestion with a MySQL named lock (`GET_LOCK`) taken as the first statement of the transaction to avoid REPEATABLE READ snapshot misses; verified with a Testcontainers integration test (6 threads × 20 runs)
-- **Idempotent edge ingestion with commit atomicity**: Edge event UUID deduplication, a transactional outbox for alerts, and Redis Pub/Sub → SSE pushes sent only after commit
-- **Default-deny video access**: Ed25519-signed 60-second viewing tokens verified offline by edge devices plus a per-facility IP allowlist; authored an ADR comparing video delivery paths
-- **Requirement changes absorbed safely**: Reworked the event domain (3-state model, daily case numbering, 2-step re-alerts, 30-min inactivity alerts, test mode) together with Flyway migrations, tests, and spec-ID traceability
-- **Alert latency & resilience**: Micrometer latency timer (p95) for the 5-second alert KPI, Resilience4j retry for FCM, and a Redis cache-aside dashboard with MySQL fallback
-- **KC (RF) certification prep**: Consulted designated test labs for the edge device
+- **Idempotent device ingestion with commit atomicity**: Event-ID deduplication for device retries, a transactional outbox for notifications, and Redis Pub/Sub → SSE pushes sent only after commit
+- **Default-deny access control**: Short-lived Ed25519-signed tokens verified offline by edge devices plus a network allowlist; authored an ADR comparing delivery architectures
+- **Requirement changes absorbed safely**: Reworked the event domain model (state model, numbering, multi-step re-notification, test mode) together with Flyway migrations, tests, and spec-ID traceability
+- **Latency & resilience**: Micrometer latency timer (p95) for the notification SLA, Resilience4j retry for push delivery, and a Redis cache-aside dashboard with MySQL fallback
+- **KC (RF) certification prep**: Consulted designated test labs for the device
 
 </details>
 
