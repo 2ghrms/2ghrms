@@ -84,7 +84,7 @@ Hi, I'm Hogeun Lee, — a 4th-year Computer Science student passionate about arc
 </details>
 
 <details>
-<summary><strong>Edge AI real-time billiards analytics</strong> | NOV - DEC 2026</summary>
+<summary><strong>Edge AI real-time sports analytics</strong> | NOV - DEC 2026</summary>
 
 - Designed and built a real-time CV inference pipeline on a consumer mini PC with an NPU (DeepX DX-M1)
 - **8 channels at full FPS, 6–8ms inference latency**: Offloaded decoding to the iGPU (VAAPI, 13% load) and inference to the NPU; ran inference on the low-res sub-stream while keeping sub-pixel detection accuracy

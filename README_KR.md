@@ -84,7 +84,7 @@
 </details>
 
 <details>
-<summary><strong>엣지 AI 실시간 당구 분석 시스템</strong> | 2026.11 - 2026.12</summary>
+<summary><strong>엣지 AI 실시간 스포츠 분석 시스템</strong> | 2026.11 - 2026.12</summary>
 
 - 소비자용 미니PC + NPU(DeepX DX-M1) 기반 실시간 CV 추론 파이프라인 설계·구축
 - **8채널 풀 FPS, 추론 지연 6~8ms**: 디코딩은 iGPU(VAAPI, 부하 13%), 추론은 NPU로 오프로드하고, 저해상 서브스트림에서 추론하면서 서브픽셀 검출 정확도 유지
