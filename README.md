@@ -51,7 +51,7 @@ Hi, I'm Hogeun Lee, — a 4th-year Computer Science student passionate about arc
 </details>
 
 <details open>
-<summary><strong>Soongsil University IT Support Committee, Backend Developer</strong> | AUG 2026 - Present</summary>
+<summary><strong>Soongsil University IT Support Committee, Infra/Backend Engineer</strong> | AUG 2026 - Present</summary>
 
 - Maintaining backend features of the student council homepage
 - Owned the student-side features of **PASSU V3**, a digital receipt service, developing and deploying new features
