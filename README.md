@@ -36,7 +36,7 @@ Hi, I'm Hogeun Lee, — a 4th-year Computer Science student passionate about arc
 ### 📝 Study Notes
 
 <!-- TIL: when the topic changes, replace only this line (text and link) -->
-- **TIL (Currently Learning)**: Cloud Networking & Security, preparing for Cisco CCNA | Since DEC 2026
+- **TIL (Currently Learning)**: Cloud Networking & Security, preparing for Cisco CCNA | DEC 2026
 - **Study Archive**: [CSE Major Courses & Gen Ed](https://believed-poinsettia-f0f.notion.site/SSU-CSE-Major-Courses-Gen-Ed-c285ae611d74483e899dfe95bb254d6b) — Algorithms, Computer Networks, Operating Systems, Advanced Database Organization, Backend Development, Intro to LLM & ML, and more
 
 ---
