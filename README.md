@@ -51,6 +51,18 @@ Hi, I'm Hogeun Lee, — a 4th-year Computer Science student passionate about arc
 </details>
 
 <details open>
+<summary><strong>Soongsil University IT Support Committee, Backend Developer</strong> | AUG 2026 - Present</summary>
+
+- Maintaining backend features of the student council homepage
+- Owned the student-side features of **PASSU V3**, a digital receipt service, developing and deploying new features
+- **Key work**: Revamped u-Saint OCR verification and migrated the legacy monolith to a Go-based serverless architecture
+  - **OCR failure rate 32.8% → 0%**: Benchmarked 4 recognition engines under identical conditions and switched to PP-OCRv5 with a structure-based parser
+  - **5xx rate 6.67% → 0.29% and 73% higher throughput at 1,000 concurrent users**: Identified the bottleneck as DB connection count rather than DB performance, and resolved it with reserved concurrency
+  - **~97% annual cost reduction vs. always-on servers (estimated)**: Serverless design with a self-hosted OCR model — reading 15,000 users costs about $1.6
+
+</details>
+
+<details>
 <summary><strong>Hama Lab Co., Ltd., Backend Developer</strong> | SEP 2026 - DEC 2026</summary>
 
 - Completed a 4-month internship on the backend team
@@ -104,18 +116,6 @@ Hi, I'm Hogeun Lee, — a 4th-year Computer Science student passionate about arc
 </details>
 
 </dd></dl>
-
-</details>
-
-<details open>
-<summary><strong>Soongsil University IT Support Committee, Backend Developer</strong> | AUG 2026 - Present</summary>
-
-- Maintaining backend features of the student council homepage
-- Owned the student-side features of **PASSU V3**, a digital receipt service, developing and deploying new features
-- **Key work**: Revamped u-Saint OCR verification and migrated the legacy monolith to a Go-based serverless architecture
-  - **OCR failure rate 32.8% → 0%**: Benchmarked 4 recognition engines under identical conditions and switched to PP-OCRv5 with a structure-based parser
-  - **5xx rate 6.67% → 0.29% and 73% higher throughput at 1,000 concurrent users**: Identified the bottleneck as DB connection count rather than DB performance, and resolved it with reserved concurrency
-  - **~97% annual cost reduction vs. always-on servers (estimated)**: Serverless design with a self-hosted OCR model — reading 15,000 users costs about $1.6
 
 </details>
 
