@@ -343,6 +343,7 @@
 - **AWS Certified Cloud Practitioner** (CLF-C02) | 2025.10
 - **SQLD**, 한국데이터산업진흥원 | 2025.09
 - **프로그래밍 기능사**, 한국산업인력공단 | 2023.06
+- **Oracle Database Administration 2019 Certified Professional** | 2026.12
 
 ---
 
@@ -354,4 +355,5 @@
     <a href="https://www.credly.com/badges/c15144f8-cf55-472d-abd5-f5d253456ec1/public_url"><img src="https://images.credly.com/size/340x340/images/4d4693bb-530e-4bca-9327-de07f3aa2348/image.png" alt="AWS Certified AI Practitioner" style="display: inline-block; margin-right: 10px;" height="130"/></a>
     <a href="https://www.credly.com/badges/20c77526-14ca-4ba4-8a46-f88cc23b838f/public_url"><img src="https://images.credly.com/size/340x340/images/0e284c3f-5164-4b21-8660-0d84737941bc/image.png" alt="AWS Certified Solutions Architect – Associate" style="display: inline-block; margin-right: 10px;" height="130"/></a>
     <a href="https://www.credly.com/badges/180aae01-ba78-49d1-817b-248b23603397/public_url"><img src="https://images.credly.com/size/340x340/images/88a6405e-0f26-442a-95ed-f9b9db4c857e/blob" alt="AWS Certified CloudOps Engineer â Associate" style="display: inline-block; margin-right: 10px;" height="130"/></a>
+    <a href="https://catalog-education.oracle.com/ords/certview/sharebadge?id=09B0EB53F35D23A44B515F8AD746E5D5A6458FB8DBF0276DB10B53910173DD27"><img src="https://brm-workforce.oracle.com/pdf/certview/images/DB19COCP.png" alt="Oracle Database Administration 2019 Certified Professional" style="display: inline-block; margin-right: 10px;" height="130"/></a>
 </div>
