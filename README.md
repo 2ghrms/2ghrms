@@ -348,6 +348,7 @@ Hi, I'm Hogeun Lee, — a 4th-year Computer Science student passionate about arc
 ---
 
 ### 📜 Certifications
+- **Oracle Database Administration 2019 Certified Professional** | DEC 2026
 - **AWS Certified CloudOps Engineer – Associate** (SOA-C03) | OCT 2026
 - **Engineer Information Processing**, Human Resources Development Service of Korea | SEP 2026
 - **AWS Certified Solutions Architect – Associate** (SAA-C03) | AUG 2026
@@ -356,7 +357,6 @@ Hi, I'm Hogeun Lee, — a 4th-year Computer Science student passionate about arc
 - **AWS Certified Cloud Practitioner** (CLF-C02) | OCT 2025
 - **SQL Developer**, Korea Data Agency | SEP 2025
 - **Craftsman Programming**, Human Resources Development Service of Korea | JUN 2023
-- **Oracle Database Administration 2019 Certified Professional** | DEC 2026
 
 ---
 

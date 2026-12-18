@@ -348,6 +348,7 @@
 ---
 
 ### 📜 자격증
+- **Oracle Database Administration 2019 Certified Professional** | 2026.12
 - **AWS Certified CloudOps Engineer – Associate** (SOA-C03) | 2026.10
 - **정보처리기사**, 한국산업인력공단 | 2026.09
 - **AWS Certified Solutions Architect – Associate** (SAA-C03) | 2026.08
@@ -356,7 +357,6 @@
 - **AWS Certified Cloud Practitioner** (CLF-C02) | 2025.10
 - **SQLD**, 한국데이터산업진흥원 | 2025.09
 - **프로그래밍 기능사**, 한국산업인력공단 | 2023.06
-- **Oracle Database Administration 2019 Certified Professional** | 2026.12
 
 ---
 
