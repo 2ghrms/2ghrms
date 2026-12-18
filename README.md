@@ -63,7 +63,7 @@ Hi, I'm Hogeun Lee, — a 4th-year Computer Science student passionate about arc
 </details>
 
 <details>
-<summary><strong>Hama Lab Co., Ltd., Backend Developer</strong> | SEP 2026 - DEC 2026</summary>
+<summary><strong>Hama Lab Co., Ltd., Backend Developer Intern</strong> | SEP 2026 - DEC 2026</summary>
 
 - Completed a 4-month internship on the backend team
 - **Overview**: Built backend APIs for two global services (education / dating) serving **62K+ production users**, then owned the event pipeline of a B2B AI monitoring PoC and built a real-time edge AI inference system
