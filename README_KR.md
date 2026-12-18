@@ -36,7 +36,7 @@
 ### 📝 학습 기록
 
 <!-- TIL: 주제가 바뀌면 이 줄(문구와 링크)만 교체 -->
-- **TIL (최근 공부)**: 클라우드 네트워크·보안, CCNA 자격 취득 준비 | 2026.12
+- **TIL (최근 공부)**: 클라우드 네트워크·보안, CCNA 자격 취득 준비
 - **학습 아카이브**: [CSE Major Courses & Gen Ed](https://believed-poinsettia-f0f.notion.site/SSU-CSE-Major-Courses-Gen-Ed-c285ae611d74483e899dfe95bb254d6b) — 알고리즘, 컴퓨터 네트워크, 운영체제, 고급 데이터베이스, 백엔드 개발, LLM·머신러닝 개론 등 전공·교양 과목 정리
 
 ---
