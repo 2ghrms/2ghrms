@@ -3,7 +3,7 @@
 ### 🙌 소개
 
 > 안녕하세요, 숭실대학교 컴퓨터학부 4학년 이호근입니다. \
-> 기술 선택의 이유와 트레이드 오프를 중요하게 생각하며, Spring Boot 기반 서버 설계와 클라우드 인프라를 다룹니다.
+> 기술 선택의 이유와 트레이드 오프를 중요하게 생각하며, AWS 기반 인프라와 Spring Boot 기반 서버 설계를 다룹니다.
 ---
 
 ### 🎓 학력
@@ -36,7 +36,7 @@
 ### 📝 학습 기록
 
 <!-- TIL: 주제가 바뀌면 이 줄(문구와 링크)만 교체 -->
-- **TIL (최근 공부)**: [Oracle Database Administration II (1Z0-083)](https://believed-poinsettia-f0f.notion.site/1Z0-083-Oracle-Database-Administration-II-3f5b722de71e80ef8abdc57cf6a045e9), Oracle OCP 자격 취득 준비 | 2026.11 ~
+- **TIL (최근 공부)**: 클라우드 네트워크·보안, CCNA 자격 취득 준비 중
 - **학습 아카이브**: [CSE Major Courses & Gen Ed](https://believed-poinsettia-f0f.notion.site/SSU-CSE-Major-Courses-Gen-Ed-c285ae611d74483e899dfe95bb254d6b) — 알고리즘, 컴퓨터 네트워크, 운영체제, 고급 데이터베이스, 백엔드 개발, LLM·머신러닝 개론 등 전공·교양 과목 정리
 
 ---
@@ -44,7 +44,26 @@
 ### 💼 활동 경험 및 경력
 
 <details open>
-<summary><strong>(주)하마랩, 백엔드 개발자</strong> | 2026.09 - 2026.12</summary>
+<summary><strong>CJ올리브네트웍스, 클라우드 서비스 엔지니어 인턴</strong> | 2026.12 - 진행 중</summary>
+
+- 클라우드 서비스 엔지니어 인턴으로 과제 수행 중
+
+</details>
+
+<details open>
+<summary><strong>숭실대학교 IT 지원위원회, 인프라/백엔드 개발자</strong> | 2026.08 - 진행 중</summary>
+
+- 총학생회 홈페이지 백엔드 기능 유지보수
+- 디지털 수령증 서비스 **PASSU V3**의 학생 기능을 담당하여 신기능 개발 및 배포
+- **주요 업무**: 유세인트 OCR 인증 개편 및 기존 모놀리식 애플리케이션을 Go 기반 서버리스 구조로 전환
+  - **OCR 판독 실패율 32.8% → 0%**: 인식 엔진 4종을 같은 조건으로 비교해 PP-OCRv5와 구조 기반 파서로 교체
+  - **동시 접속 1,000명 부하에서 5xx 6.67% → 0.29%, 처리량 73% 향상**: 병목이 DB 성능이 아닌 DB 연결 수임을 찾아내 예약 동시성(Reserved Concurrency)으로 해결
+  - **상시 서버 대비 연간 비용 약 97% 절감 (추정)**: 서버리스 구조로 설계하고 OCR 모델은 자체 호스팅, 15,000명 판독 비용 약 $1.6
+
+</details>
+
+<details>
+<summary><strong>(주)하마랩, 백엔드 개발자 인턴</strong> | 2026.09 - 2026.12</summary>
 
 - 백엔드 팀에서 4개월 인턴십 수료
 - **개요**: 글로벌 서비스 2개(교육/데이팅)의 백엔드 API를 설계·구현해 **운영 사용자 62K+** 를 지원했고, 이후 B2B AI 관제 PoC의 이벤트 파이프라인을 맡고 실시간 엣지 AI 추론 시스템을 구축
@@ -97,18 +116,6 @@
 </details>
 
 </dd></dl>
-
-</details>
-
-<details open>
-<summary><strong>숭실대학교 IT 지원위원회, 백엔드 개발자</strong> | 2026.08 - 진행 중</summary>
-
-- 총학생회 홈페이지 백엔드 기능 유지보수
-- 디지털 수령증 서비스 **PASSU V3**의 학생 기능을 담당하여 신기능 개발 및 배포
-- **주요 업무**: 유세인트 OCR 인증 개편 및 기존 모놀리식 애플리케이션을 Go 기반 서버리스 구조로 전환
-  - **OCR 판독 실패율 32.8% → 0%**: 인식 엔진 4종을 같은 조건으로 비교해 PP-OCRv5와 구조 기반 파서로 교체
-  - **동시 접속 1,000명 부하에서 5xx 6.67% → 0.29%, 처리량 73% 향상**: 병목이 DB 성능이 아닌 DB 연결 수임을 찾아내 예약 동시성(Reserved Concurrency)으로 해결
-  - **상시 서버 대비 연간 비용 약 97% 절감 (추정)**: 서버리스 구조로 설계하고 OCR 모델은 자체 호스팅, 15,000명 판독 비용 약 $1.6
 
 </details>
 
@@ -191,6 +198,30 @@
 ### 📚 수상 & 프로젝트
 
 <details open>
+<summary><strong>Team ASSU, 풀스택 개발자 (Android + Spring Boot)</strong> | 2025.05 - 진행 중</summary>
+
+- **수상**: 숭실대 IT 프로젝트 공모전 수상, 2025.11
+- **개요**: 대학생과 지역 상권을 연결하는 올인원 제휴 관리 플랫폼 ([Play Store 링크](https://play.google.com/store/apps/details?id=com.ssu.assu))
+
+    > 서비스 기획부터 개발, 1년 이상의 실서비스 운영까지 전 과정 주도
+    > 
+    > MVVM 아키텍처 기반 Android 앱 개발
+    > 
+    > Spring Security 기반 4가지 Role RBAC 설계 및 백오피스 환경 구축
+    > 
+    > k3s + ArgoCD 기반 운영환경 CI/CD 구축
+    > 
+    > Grafana Alloy, Grafana 기반 모니터링 구축 및 알림 규칙 연동으로 장애 발생 시 10분 내 롤백 조치 체계 마련
+    > 
+    > 요청당 SQL을 35개에서 2개로 줄여(fetch join, LAZY + batch fetching, 바이트코드 enhancement) 같은 부하에서 p95 931ms → 82ms, 처리량 24% 향상
+    > 
+    > cordon·drain 컷오버로 dev 노드를 Spot 인스턴스(월 약 $10.7)로 전환하고, prod·dev 외부 Synthetic 헬스체크와 Spot 회수 알림(EventBridge → Discord) 구성
+    > 
+    > GitHub Actions 기반 AIOps 봇 구축: prod 5xx 알림 시 약 2분 내 마스킹된 원인 분석 이슈 자동 생성, 같은 에러는 중복 판정하고 수정 PR은 라벨 승인 후에만 생성
+
+</details>
+
+<details>
 <summary><strong>CJ AI Cloudwave 1기, PM & Full-Stack Developer</strong> | 2026.08</summary>
 
 - **수상**: CJ 올리브네트웍스 AI Cloud Wave 1기 최우수상, 2026.08
@@ -207,24 +238,6 @@
     > ML 알고리즘 튜닝으로 이상탐지 재현율 3배 향상, 오탐 7배 감소
     >
     > 시그니처 기반 판정 캐시로 반복 인시던트 재진단 지연 최대 169배 단축
-
-</details>
-
-<details open>
-<summary><strong>Team ASSU, 풀스택 개발자 (Android + Spring Boot)</strong> | 2025.05 - 진행 중</summary>
-
-- **수상**: 숭실대 IT 프로젝트 공모전 수상, 2025.11
-- **개요**: 대학생과 지역 상권을 연결하는 올인원 제휴 관리 플랫폼 ([Play Store 링크](https://play.google.com/store/apps/details?id=com.ssu.assu))
-
-    > 서비스 기획부터 개발, 1년 이상의 실서비스 운영까지 전 과정 주도
-    > 
-    > MVVM 아키텍처 기반 Android 앱 개발
-    > 
-    > Spring Security 기반 4가지 Role RBAC 설계 및 백오피스 환경 구축
-    > 
-    > k3s + ArgoCD 기반 운영환경 CI/CD 구축
-    > 
-    > Grafana Alloy, Grafana 기반 모니터링 구축 및 알림 규칙 연동으로 장애 발생 시 10분 내 롤백 조치 체계 마련
 
 </details>
 
@@ -335,6 +348,7 @@
 ---
 
 ### 📜 자격증
+- **Oracle Database Administration 2019 Certified Professional** | 2026.12
 - **AWS Certified CloudOps Engineer – Associate** (SOA-C03) | 2026.10
 - **정보처리기사**, 한국산업인력공단 | 2026.09
 - **AWS Certified Solutions Architect – Associate** (SAA-C03) | 2026.08
@@ -354,4 +368,5 @@
     <a href="https://www.credly.com/badges/c15144f8-cf55-472d-abd5-f5d253456ec1/public_url"><img src="https://images.credly.com/size/340x340/images/4d4693bb-530e-4bca-9327-de07f3aa2348/image.png" alt="AWS Certified AI Practitioner" style="display: inline-block; margin-right: 10px;" height="130"/></a>
     <a href="https://www.credly.com/badges/20c77526-14ca-4ba4-8a46-f88cc23b838f/public_url"><img src="https://images.credly.com/size/340x340/images/0e284c3f-5164-4b21-8660-0d84737941bc/image.png" alt="AWS Certified Solutions Architect – Associate" style="display: inline-block; margin-right: 10px;" height="130"/></a>
     <a href="https://www.credly.com/badges/180aae01-ba78-49d1-817b-248b23603397/public_url"><img src="https://images.credly.com/size/340x340/images/88a6405e-0f26-442a-95ed-f9b9db4c857e/blob" alt="AWS Certified CloudOps Engineer â Associate" style="display: inline-block; margin-right: 10px;" height="130"/></a>
+    <a href="https://catalog-education.oracle.com/ords/certview/sharebadge?id=09B0EB53F35D23A44B515F8AD746E5D5A6458FB8DBF0276DB10B53910173DD27"><img src="https://brm-workforce.oracle.com/pdf/certview/images/DB19COCP.png" alt="Oracle Database Administration 2019 Certified Professional" style="display: inline-block; margin-right: 10px;" height="130"/></a>
 </div>

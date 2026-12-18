@@ -36,7 +36,7 @@ Hi, I'm Hogeun Lee, — a 4th-year Computer Science student passionate about arc
 ### 📝 Study Notes
 
 <!-- TIL: when the topic changes, replace only this line (text and link) -->
-- **TIL (Currently Learning)**: [Oracle Database Administration II (1Z0-083)](https://believed-poinsettia-f0f.notion.site/1Z0-083-Oracle-Database-Administration-II-3f5b722de71e80ef8abdc57cf6a045e9), preparing for Oracle OCP | Since NOV 2026
+- **TIL (Currently Learning)**: Cloud Networking & Security, preparing for Cisco CCNA
 - **Study Archive**: [CSE Major Courses & Gen Ed](https://believed-poinsettia-f0f.notion.site/SSU-CSE-Major-Courses-Gen-Ed-c285ae611d74483e899dfe95bb254d6b) — Algorithms, Computer Networks, Operating Systems, Advanced Database Organization, Backend Development, Intro to LLM & ML, and more
 
 ---
@@ -44,7 +44,26 @@ Hi, I'm Hogeun Lee, — a 4th-year Computer Science student passionate about arc
 ### 💼 Experiences
 
 <details open>
-<summary><strong>Hama Lab Co., Ltd., Backend Developer</strong> | SEP 2026 - DEC 2026</summary>
+<summary><strong>CJ OliveNetworks, Cloud Service Engineer Intern</strong> | DEC 2026 - Present</summary>
+
+- Working on the intern assignment as a cloud service engineer intern
+
+</details>
+
+<details open>
+<summary><strong>Soongsil University IT Support Committee, Infra/Backend Engineer</strong> | AUG 2026 - Present</summary>
+
+- Maintaining backend features of the student council homepage
+- Owned the student-side features of **PASSU V3**, a digital receipt service, developing and deploying new features
+- **Key work**: Revamped u-Saint OCR verification and migrated the legacy monolith to a Go-based serverless architecture
+  - **OCR failure rate 32.8% → 0%**: Benchmarked 4 recognition engines under identical conditions and switched to PP-OCRv5 with a structure-based parser
+  - **5xx rate 6.67% → 0.29% and 73% higher throughput at 1,000 concurrent users**: Identified the bottleneck as DB connection count rather than DB performance, and resolved it with reserved concurrency
+  - **~97% annual cost reduction vs. always-on servers (estimated)**: Serverless design with a self-hosted OCR model — reading 15,000 users costs about $1.6
+
+</details>
+
+<details>
+<summary><strong>Hama Lab Co., Ltd., Backend Developer Intern</strong> | SEP 2026 - DEC 2026</summary>
 
 - Completed a 4-month internship on the backend team
 - **Overview**: Built backend APIs for two global services (education / dating) serving **62K+ production users**, then owned the event pipeline of a B2B AI monitoring PoC and built a real-time edge AI inference system
@@ -97,18 +116,6 @@ Hi, I'm Hogeun Lee, — a 4th-year Computer Science student passionate about arc
 </details>
 
 </dd></dl>
-
-</details>
-
-<details open>
-<summary><strong>Soongsil University IT Support Committee, Backend Developer</strong> | AUG 2026 - Present</summary>
-
-- Maintaining backend features of the student council homepage
-- Owned the student-side features of **PASSU V3**, a digital receipt service, developing and deploying new features
-- **Key work**: Revamped u-Saint OCR verification and migrated the legacy monolith to a Go-based serverless architecture
-  - **OCR failure rate 32.8% → 0%**: Benchmarked 4 recognition engines under identical conditions and switched to PP-OCRv5 with a structure-based parser
-  - **5xx rate 6.67% → 0.29% and 73% higher throughput at 1,000 concurrent users**: Identified the bottleneck as DB connection count rather than DB performance, and resolved it with reserved concurrency
-  - **~97% annual cost reduction vs. always-on servers (estimated)**: Serverless design with a self-hosted OCR model — reading 15,000 users costs about $1.6
 
 </details>
 
@@ -191,6 +198,30 @@ Hi, I'm Hogeun Lee, — a 4th-year Computer Science student passionate about arc
 ### 📚 Achievements & Projects
 
 <details open>
+<summary><strong>Team ASSU, Full Stack Developer (Android + Spring Boot)</strong> | MAY 2025 - Present</summary>
+
+- **Award**: Soongsil University IT Project Competition (Service Launch & Operation), NOV 2025
+- **Overview**: All-in-one partnership management platform between university students and local businesses ([Play Store Link](https://play.google.com/store/apps/details?id=com.ssu.assu))
+
+    > Led the entire lifecycle, from service ideation and development to over a year of live service operation
+    > 
+    > Developed the Android app based on MVVM architecture
+    > 
+    > Implemented 4-role RBAC with Spring Security and built a back-office admin environment
+    > 
+    > Set up production CI/CD with k3s and ArgoCD
+    > 
+    > Built monitoring with Grafana Alloy and Grafana, with integrated alert rules enabling rollback-based remediation within 10 minutes
+    > 
+    > Cut per-request SQL from 35 to 2 (fetch join, LAZY + batch fetching, bytecode enhancement), improving p95 from 931ms to 82ms and throughput by 24% under the same load
+    > 
+    > Moved the dev node to a Spot instance (~$10.7/month) through a cordon/drain cutover, and added external synthetic health checks for prod/dev plus Spot interruption alerts (EventBridge → Discord)
+    > 
+    > Built a GitHub Actions-based AIOps bot: a prod 5xx alert opens a masked root-cause analysis issue in about 2 minutes, repeats are deduplicated, and fix PRs are generated only after label approval
+
+</details>
+
+<details>
 <summary><strong>CJ AI Cloudwave Cohort 1, PM & Full-Stack Developer</strong> | AUG 2026</summary>
 
 - **Award**: CJ Olive Networks AI Cloud Wave Cohort 1 — Excellence Award, AUG 2026
@@ -207,24 +238,6 @@ Hi, I'm Hogeun Lee, — a 4th-year Computer Science student passionate about arc
     > Raised ML anomaly-detection recall 3x and cut false positives 7x through algorithm tuning
     >
     > Cut repeat-incident diagnosis latency up to 169x with a signature-based verdict cache
-
-</details>
-
-<details open>
-<summary><strong>Team ASSU, Full Stack Developer (Android + Spring Boot)</strong> | MAY 2025 - Present</summary>
-
-- **Award**: Soongsil University IT Project Competition (Service Launch & Operation), NOV 2025
-- **Overview**: All-in-one partnership management platform between university students and local businesses ([Play Store Link](https://play.google.com/store/apps/details?id=com.ssu.assu))
-
-    > Led the entire lifecycle, from service ideation and development to over a year of live service operation
-    > 
-    > Developed the Android app based on MVVM architecture
-    > 
-    > Implemented 4-role RBAC with Spring Security and built a back-office admin environment
-    > 
-    > Set up production CI/CD with k3s and ArgoCD
-    > 
-    > Built monitoring with Grafana Alloy and Grafana, with integrated alert rules enabling rollback-based remediation within 10 minutes
 
 </details>
 
@@ -335,6 +348,7 @@ Hi, I'm Hogeun Lee, — a 4th-year Computer Science student passionate about arc
 ---
 
 ### 📜 Certifications
+- **Oracle Database Administration 2019 Certified Professional** | DEC 2026
 - **AWS Certified CloudOps Engineer – Associate** (SOA-C03) | OCT 2026
 - **Engineer Information Processing**, Human Resources Development Service of Korea | SEP 2026
 - **AWS Certified Solutions Architect – Associate** (SAA-C03) | AUG 2026
@@ -354,4 +368,5 @@ Hi, I'm Hogeun Lee, — a 4th-year Computer Science student passionate about arc
     <a href="https://www.credly.com/badges/c15144f8-cf55-472d-abd5-f5d253456ec1/public_url"><img src="https://images.credly.com/size/340x340/images/4d4693bb-530e-4bca-9327-de07f3aa2348/image.png" alt="AWS Certified AI Practitioner" style="display: inline-block; margin-right: 10px;" height="130"/></a>
     <a href="https://www.credly.com/badges/20c77526-14ca-4ba4-8a46-f88cc23b838f/public_url"><img src="https://images.credly.com/size/340x340/images/0e284c3f-5164-4b21-8660-0d84737941bc/image.png" alt="AWS Certified Solutions Architect – Associate" style="display: inline-block; margin-right: 10px;" height="130"/></a>
     <a href="https://www.credly.com/badges/180aae01-ba78-49d1-817b-248b23603397/public_url"><img src="https://images.credly.com/size/340x340/images/88a6405e-0f26-442a-95ed-f9b9db4c857e/blob" alt="AWS Certified CloudOps Engineer â Associate" style="display: inline-block; margin-right: 10px;" height="130"/></a>
+    <a href="https://catalog-education.oracle.com/ords/certview/sharebadge?id=09B0EB53F35D23A44B515F8AD746E5D5A6458FB8DBF0276DB10B53910173DD27"><img src="https://brm-workforce.oracle.com/pdf/certview/images/DB19COCP.png" alt="Oracle Database Administration 2019 Certified Professional" style="display: inline-block; margin-right: 10px;" height="130"/></a>
 </div>
