@@ -198,6 +198,30 @@
 ### 📚 수상 & 프로젝트
 
 <details open>
+<summary><strong>Team ASSU, 풀스택 개발자 (Android + Spring Boot)</strong> | 2025.05 - 진행 중</summary>
+
+- **수상**: 숭실대 IT 프로젝트 공모전 수상, 2025.11
+- **개요**: 대학생과 지역 상권을 연결하는 올인원 제휴 관리 플랫폼 ([Play Store 링크](https://play.google.com/store/apps/details?id=com.ssu.assu))
+
+    > 서비스 기획부터 개발, 1년 이상의 실서비스 운영까지 전 과정 주도
+    > 
+    > MVVM 아키텍처 기반 Android 앱 개발
+    > 
+    > Spring Security 기반 4가지 Role RBAC 설계 및 백오피스 환경 구축
+    > 
+    > k3s + ArgoCD 기반 운영환경 CI/CD 구축
+    > 
+    > Grafana Alloy, Grafana 기반 모니터링 구축 및 알림 규칙 연동으로 장애 발생 시 10분 내 롤백 조치 체계 마련
+    > 
+    > 요청당 SQL을 35개에서 2개로 줄여(fetch join, LAZY + batch fetching, 바이트코드 enhancement) 같은 부하에서 p95 931ms → 82ms, 처리량 24% 향상
+    > 
+    > cordon·drain 컷오버로 dev 노드를 Spot 인스턴스(월 약 $10.7)로 전환하고, prod·dev 외부 Synthetic 헬스체크와 Spot 회수 알림(EventBridge → Discord) 구성
+    > 
+    > GitHub Actions 기반 AIOps 봇 구축: prod 5xx 알림 시 약 2분 내 마스킹된 원인 분석 이슈 자동 생성, 같은 에러는 중복 판정하고 수정 PR은 라벨 승인 후에만 생성
+
+</details>
+
+<details>
 <summary><strong>CJ AI Cloudwave 1기, PM & Full-Stack Developer</strong> | 2026.08</summary>
 
 - **수상**: CJ 올리브네트웍스 AI Cloud Wave 1기 최우수상, 2026.08
@@ -214,24 +238,6 @@
     > ML 알고리즘 튜닝으로 이상탐지 재현율 3배 향상, 오탐 7배 감소
     >
     > 시그니처 기반 판정 캐시로 반복 인시던트 재진단 지연 최대 169배 단축
-
-</details>
-
-<details open>
-<summary><strong>Team ASSU, 풀스택 개발자 (Android + Spring Boot)</strong> | 2025.05 - 진행 중</summary>
-
-- **수상**: 숭실대 IT 프로젝트 공모전 수상, 2025.11
-- **개요**: 대학생과 지역 상권을 연결하는 올인원 제휴 관리 플랫폼 ([Play Store 링크](https://play.google.com/store/apps/details?id=com.ssu.assu))
-
-    > 서비스 기획부터 개발, 1년 이상의 실서비스 운영까지 전 과정 주도
-    > 
-    > MVVM 아키텍처 기반 Android 앱 개발
-    > 
-    > Spring Security 기반 4가지 Role RBAC 설계 및 백오피스 환경 구축
-    > 
-    > k3s + ArgoCD 기반 운영환경 CI/CD 구축
-    > 
-    > Grafana Alloy, Grafana 기반 모니터링 구축 및 알림 규칙 연동으로 장애 발생 시 10분 내 롤백 조치 체계 마련
 
 </details>
 

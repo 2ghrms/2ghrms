@@ -198,6 +198,30 @@ Hi, I'm Hogeun Lee, — a 4th-year Computer Science student passionate about arc
 ### 📚 Achievements & Projects
 
 <details open>
+<summary><strong>Team ASSU, Full Stack Developer (Android + Spring Boot)</strong> | MAY 2025 - Present</summary>
+
+- **Award**: Soongsil University IT Project Competition (Service Launch & Operation), NOV 2025
+- **Overview**: All-in-one partnership management platform between university students and local businesses ([Play Store Link](https://play.google.com/store/apps/details?id=com.ssu.assu))
+
+    > Led the entire lifecycle, from service ideation and development to over a year of live service operation
+    > 
+    > Developed the Android app based on MVVM architecture
+    > 
+    > Implemented 4-role RBAC with Spring Security and built a back-office admin environment
+    > 
+    > Set up production CI/CD with k3s and ArgoCD
+    > 
+    > Built monitoring with Grafana Alloy and Grafana, with integrated alert rules enabling rollback-based remediation within 10 minutes
+    > 
+    > Cut per-request SQL from 35 to 2 (fetch join, LAZY + batch fetching, bytecode enhancement), improving p95 from 931ms to 82ms and throughput by 24% under the same load
+    > 
+    > Moved the dev node to a Spot instance (~$10.7/month) through a cordon/drain cutover, and added external synthetic health checks for prod/dev plus Spot interruption alerts (EventBridge → Discord)
+    > 
+    > Built a GitHub Actions-based AIOps bot: a prod 5xx alert opens a masked root-cause analysis issue in about 2 minutes, repeats are deduplicated, and fix PRs are generated only after label approval
+
+</details>
+
+<details>
 <summary><strong>CJ AI Cloudwave Cohort 1, PM & Full-Stack Developer</strong> | AUG 2026</summary>
 
 - **Award**: CJ Olive Networks AI Cloud Wave Cohort 1 — Excellence Award, AUG 2026
@@ -214,24 +238,6 @@ Hi, I'm Hogeun Lee, — a 4th-year Computer Science student passionate about arc
     > Raised ML anomaly-detection recall 3x and cut false positives 7x through algorithm tuning
     >
     > Cut repeat-incident diagnosis latency up to 169x with a signature-based verdict cache
-
-</details>
-
-<details open>
-<summary><strong>Team ASSU, Full Stack Developer (Android + Spring Boot)</strong> | MAY 2025 - Present</summary>
-
-- **Award**: Soongsil University IT Project Competition (Service Launch & Operation), NOV 2025
-- **Overview**: All-in-one partnership management platform between university students and local businesses ([Play Store Link](https://play.google.com/store/apps/details?id=com.ssu.assu))
-
-    > Led the entire lifecycle, from service ideation and development to over a year of live service operation
-    > 
-    > Developed the Android app based on MVVM architecture
-    > 
-    > Implemented 4-role RBAC with Spring Security and built a back-office admin environment
-    > 
-    > Set up production CI/CD with k3s and ArgoCD
-    > 
-    > Built monitoring with Grafana Alloy and Grafana, with integrated alert rules enabling rollback-based remediation within 10 minutes
 
 </details>
 
