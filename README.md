@@ -44,6 +44,13 @@ Hi, I'm Hogeun Lee, — a 4th-year Computer Science student passionate about arc
 ### 💼 Experiences
 
 <details open>
+<summary><strong>CJ OliveNetworks, Cloud Service Engineer Intern</strong> | DEC 2026 - Present</summary>
+
+- Working on the intern assignment as a cloud service engineer intern
+
+</details>
+
+<details open>
 <summary><strong>Hama Lab Co., Ltd., Backend Developer</strong> | SEP 2026 - DEC 2026</summary>
 
 - Completed a 4-month internship on the backend team

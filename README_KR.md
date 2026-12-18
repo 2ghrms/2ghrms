@@ -44,6 +44,13 @@
 ### 💼 활동 경험 및 경력
 
 <details open>
+<summary><strong>CJ올리브네트웍스, 클라우드 서비스 엔지니어 인턴</strong> | 2026.12 - 진행 중</summary>
+
+- 클라우드 서비스 엔지니어 인턴으로 과제 수행 중
+
+</details>
+
+<details open>
 <summary><strong>(주)하마랩, 백엔드 개발자</strong> | 2026.09 - 2026.12</summary>
 
 - 백엔드 팀에서 4개월 인턴십 수료
